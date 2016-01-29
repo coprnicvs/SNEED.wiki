@@ -1,5 +1,5 @@
-Welcome to the Daidalos for Unity3D wiki!
+Welcome to the SNEED  wiki!
 
 [[Any Suggestions on new features |Feature Requests]]?
 
-[[Setting up a project |Project Setup]] with the Daidolos framework.
+[[Setting up a project |Project Setup]] with the SNEED framework.
