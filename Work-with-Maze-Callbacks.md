@@ -28,3 +28,8 @@ public void SomethingHappensWithinTheMaze(MazeUnitEvent evt)
 }
 
 ```
+
+**Why should you use this?**
+
+The each unit has a collision box which causes the Unity3D specific `OnTrigger...` events.
+To avoid the necessity of attaching your logic to all events of all units this little abstractions is introduced.
