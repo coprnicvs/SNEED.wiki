@@ -1,4 +1,4 @@
-Welcome to the SNEED  wiki!
+# Welcome to the SNEED  wiki!
 
 [[Setting up a project |Project Setup]] with the SNEED framework.
 
@@ -8,3 +8,9 @@ Welcome to the SNEED  wiki!
 
 [[Any Suggestions on new features |Feature Requests]]?
 
+# Learning
+
+The project makes heavily use of Editor Extensions for Unity3D.
+
+To Contribute see the following tutorials as introduction:
+[Tuts Plus Grid Editor](http://code.tutsplus.com/tutorials/how-to-add-your-own-tools-to-unitys-editor--active-10047 "Simple Grid Editor")
