@@ -2,8 +2,8 @@
 
 SNEED is basically a Unity3D extension, implementing a toolbox for spatial navigation experiments in virtual reality.
 
-<img src="images/aMazeSchema.png" width="250">
-<img src="images/viewHallway.png" width="250">
+<img src="https://raw.githubusercontent.com/wiki/xfleckx/SNEED/images/aMazeSchema.png" width="250">
+<img src="https://raw.githubusercontent.com/wiki/xfleckx/SNEED/images/viewHallway.png" width="250">
 
 [[Setting up a project |Project Setup]] with the SNEED framework.
 
