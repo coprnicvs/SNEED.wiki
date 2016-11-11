@@ -24,6 +24,7 @@ to get access to the Events published by the Maze.
 4. Choose Selection Mode
     - Select Units
     - Press Merge Units to get Pathways
+**Do not remove walls manually! It could cause issues with the export function since open or closed walls are not encoded correctly!**
     
 5. remove one or more walls to get an entrance
 6. *NOT WORKING PROPERLY* Bake the Maze to a single mesh
