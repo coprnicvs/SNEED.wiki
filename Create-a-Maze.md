@@ -4,18 +4,10 @@ The Maze itself should also be persisted as a [Prefab](http://docs.unity3d.com/M
 
 ![A maze](images/create_maze/maze.png "A maze")
 
-# Use a Maze
-
-1. Just Drag and drop the Maze to the Scene
-2. From a Script call:
-```cs
-var maze = FindObjectOfType<beMobileMaze>();
-maze.MazeUnitEventOccured += OnMazeUnitEvent;
-```
-to get access to the Events published by the Maze.
-3. Process the Event 
 
 # Create a Maze
+The creation process is implemented as a workflow within an EditorWindow.
+
 
 1. Choose or Create a Unit prefab
 2. Set Dimensions of the Maze
@@ -29,3 +21,14 @@ to get access to the Events published by the Maze.
 5. remove one or more walls to get an entrance
 6. *NOT WORKING PROPERLY* Bake the Maze to a single mesh
 7. Save the Maze as a Prefab somewhere in your project
+
+# Use a Maze
+
+1. Just Drag and drop the Prefab of a Maze to the Scene
+2. From a Script call:
+```cs
+var maze = FindObjectOfType<beMobileMaze>();
+maze.MazeUnitEventOccured += OnMazeUnitEvent;
+```
+to get access to the Events published by the Maze.
+3. Process the Event 
