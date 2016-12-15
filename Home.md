@@ -5,11 +5,9 @@ SNEED is basically a Unity3D extension, implementing a toolbox for spatial navig
 <img src="https://raw.githubusercontent.com/wiki/xfleckx/SNEED/images/aMazeSchema.png" width="250">
 <img src="https://raw.githubusercontent.com/wiki/xfleckx/SNEED/images/viewHallway.png" width="250">
 
-[[Setting up a project |Project Setup]] with the SNEED framework.
+Using the SNEED Editor in your project [[project |Project Setup]].
 
-[[Create a Maze]]
-
-[[Work with Maze Callbacks]]
+Hands on [[creating a maze |Create a Maze]].
 
 [[Any Suggestions on new features |Feature Requests]]?
 
@@ -21,7 +19,7 @@ Please use the github workflow, meaning pull requests and especially the ticket 
 **Design considerations:**
 
 Components created with this extensions are considered to be used by scientists with mostly other backgrounds than programming.
-So, consider to create simple top level calls for each component. See the [[Work with Maze Callbacks]] example. 
+So, consider to create simple top level calls for each component. See the [[Use a Maze]] introduction. 
 So, each component could be used in a simple procedural style. 
 
 # Learning
