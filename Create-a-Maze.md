@@ -16,12 +16,12 @@ Step 1: When the Workflow shows up and their is no maze selected, it's just one 
 
 Step 2: Define the dimensions of the whole maze and set the dimension of the units used in this maze. Than click ***Create***.
 
-![Maze Dimensions](images/create_maze/step1_b.png "Defining Dimensions")
+![Maze Dimensions](images/create_maze/step1_b.PNG "Defining Dimensions")
 
 Step 3: Create a Unit prefab. Therefor, another assistent has been created. Get access to it through clicking the '''Create Unit''' Button. See the Documentation for the [Unit Creator](). After creating a Unit it gets automaticaly referenced to the workflow.
     If you already have an prefab representing a Unit, just drag it to the Unit prefab Object slot. 
 
-![Unit selection](images/create_maze/step2_a.png "Unit selection")
+![Unit selection](images/create_maze/step2_a.PNG "Unit selection")
 
 Step 3: Now with a Unit selected you can put Units to the Grid within the Editor Scene View.
 
