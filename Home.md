@@ -24,7 +24,7 @@ Hands on [[creating a maze |Create a Maze]].
 Lighting the using baked and realtime lights might reveal the structure of your maze by showing the edges of a Unit.
 Since the units are made of separated meshes parented to their units the edges will be shown.
 
-<img src="https://raw.githubusercontent.com/wiki/xfleckx/SNEED/images/LightingIssue.png" width="250">
+<img src="https://raw.githubusercontent.com/wiki/xfleckx/SNEED/images/lightingIssue.png" width="250">
  
 
 
