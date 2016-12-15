@@ -70,19 +70,3 @@ If necessary for later data analytics outside of Unity. The **Export Maze** opti
 This file contains simple matrices which could be parsed by MATLAB or Python to get the structure of the maze as a matrix.
 
 See the MAZELAB documentation for an example. 
-
-# Use a Maze
-
-1. Just Drag and drop the Prefab of a Maze to the Scene
-2. From a Script, call:
-```cs
-void Start(){
-    var maze = FindObjectOfType<beMobileMaze>();
-    maze.MazeUnitEventOccured += OnMazeUnitEvent;
-}
-
-private void OnMazeUnitEvent(MazeUnitEvent unitEvent)
-```
-to get access to the Events published by the Maze during the runtime.
-
-3. Process the Event 
