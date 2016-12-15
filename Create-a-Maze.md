@@ -10,7 +10,7 @@ To get access to the Window, choose the ***SNEED -> Maze -> Creation workflow***
 
 Step 1: When the Workflow shows up and their is no maze selected, it's just one option to set the Workflow in a creation mode. Click ***Maze Creation*** and the ***New***. 
 
-![Maze Creation workflow](images/create_maze/step1_a.png "Maze Creation Window")
+![Maze Creation workflow](images/create_maze/step1_a.PNG "Maze Creation Window")
 
 ![StepOne](images/create_maze/step1_a.PNG)
 
@@ -52,9 +52,15 @@ Step 5: Click ***Save Prefab*** to get a _Save to file_ dialog to select the dir
 
 An additional feature is the opportunity to pre-define a way through the maze. Use the ***Edit Paths*** option within the workflow.
 
+![Unit selection](images/create_maze/path0_a.PNG "Unit selection")
+
+After clicking the **Add new Path** option. You got a new Path component on your maze. 
+Now select units for your path by left clicking units containing the green box showing a valid next element for a path. 
+![Unit selection](images/create_maze/path1_a.PNG "Unit selection")
+
 **A restriction:** your are not allowed to remove Units after paths have been created!
 
-
+**Don't forget to save your prefab!**
 
 # Use a Maze
 
