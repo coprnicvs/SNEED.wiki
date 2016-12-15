@@ -11,7 +11,7 @@ To get access to the Window, choose the ***SNEED -> Maze -> Creation workflow***
 Step 1: When the Workflow shows up and their is no maze selected, it's just one option to set the Workflow in a creation mode. Click ***Maze Creation*** and the ***New***. 
 
 
-![StepOne](images/create_maze/step1_a.png)
+![StepOne](images/create_maze/step1_a.PNG)
 
 
 Step 2: Define the dimensions of the whole maze and set the dimension of the units used in this maze. Than click ***Create***.
